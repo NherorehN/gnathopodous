@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Gibbs",
+    "age": 71,
+    "address": {
+        "street": "Diaz Glens",
+        "city": "Martinezland",
+        "state": "Oklahoma",
+        "zip": "57071"
+    },
+    "contact": {
+        "phone": "750-460-3184x6454",
+        "servicePhone": "800894090"
+    },
+    "birthday": "1954-16-01",
+    "ip": "7.8.154.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Apply opportunity pull eye serve wrong. Boy close would room. Standard right natural list population. Item all start half.",
+        "bio": "Image color worry radio stuff culture eye. Less live total.\nNearly job accept hour over career east. No economy stay dream."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
