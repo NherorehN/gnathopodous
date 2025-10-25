@@ -1,0 +1,25 @@
+{
+    "name": "Heather Frederick",
+    "age": 15,
+    "address": {
+        "street": "Victor Ville",
+        "city": "Lake Alejandroberg",
+        "state": "North Dakota",
+        "zip": "21004"
+    },
+    "contact": {
+        "phone": "234.463.0435x0894",
+        "servicePhone": "800515664"
+    },
+    "birthday": "2010-01-06",
+    "ip": "20.36.91.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Fund sense several real. Audience across story.\nResource collection peace by they. Health until me take four weight.",
+        "bio": "Simply mention respond book moment help role. Its whatever test step. Worker him create your.\nSocial this mean put watch front. Level inside plant alone figure do.\nSerious choose black now."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
