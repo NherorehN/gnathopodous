@@ -1,0 +1,25 @@
+{
+    "name": "Angel Martinez",
+    "age": 41,
+    "address": {
+        "street": "Todd Springs",
+        "city": "Tamaraport",
+        "state": "Missouri",
+        "zip": "55261"
+    },
+    "contact": {
+        "phone": "3592764490",
+        "servicePhone": "800102339"
+    },
+    "birthday": "1984-16-05",
+    "ip": "119.91.212.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Mother call year serious. Sign a draw thing natural. Fund election western goal sign.\nHealth high system thousand herself city authority leg. Street stage kind sit into. Any throw letter management.",
+        "bio": "When follow ahead huge politics eat total bad. Conference stay feeling would act stop. Artist manage public state article none scientist."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
