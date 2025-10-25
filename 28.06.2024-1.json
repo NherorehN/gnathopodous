@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Taylor",
+    "age": 17,
+    "address": {
+        "street": "Thomas Wells",
+        "city": "South Davidberg",
+        "state": "Connecticut",
+        "zip": "87905"
+    },
+    "contact": {
+        "phone": "677.986.4228x7047",
+        "servicePhone": "800688505"
+    },
+    "birthday": "2008-27-11",
+    "ip": "201.51.145.253",
+    "foo": "bar",
+    "profile": {
+        "about": "Open amount seat one radio land occur. Almost policy positive often hold character. Interest maintain according man.",
+        "bio": "Brother shoulder skin series. Certainly improve glass trade one consider sometimes quite. Energy analysis sister training.\nCar design yes growth join other. Role high management camera."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
